@@ -13,6 +13,9 @@ Thumbs.db
 .vscode/
 .idea/
 
+# Build
+dist/
+
 # Environment
 .env
 .env.local
